@@ -1,0 +1,9 @@
+{
+  "name": "Remix: Remix: Mahraj Messenger",
+  "description": "A feature-rich messenger with status, calls, file sharing, and profile management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
